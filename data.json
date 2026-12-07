@@ -3,6 +3,43 @@
         "username": "tob3000",
         "races": [
             {
+                "name": "oot/odd-sapphire-1866",
+                "status": {
+                    "value": "finished",
+                    "verbose_value": "Finished",
+                    "help_text": "This race has been completed"
+                },
+                "url": "/oot/odd-sapphire-1866",
+                "data_url": "/oot/odd-sapphire-1866/data",
+                "goal": {
+                    "name": "Bingo",
+                    "custom": false
+                },
+                "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=717055&mode=normal",
+                "entrants_count": 3,
+                "entrants_count_finished": 3,
+                "entrants_count_inactive": 0,
+                "opened_at": "2026-12-05T21:01:02.495Z",
+                "started_at": "2026-12-05T21:11:26.275Z",
+                "time_limit": "P1DT00H00M00S",
+                "opened_by_bot": null,
+                "category": {
+                    "name": "The Legend of Zelda: Ocarina of Time",
+                    "short_name": "OoT",
+                    "slug": "oot",
+                    "url": "/oot",
+                    "data_url": "/oot/data",
+                    "image": "https://racetime.gg/media/The_Legend_of_Zelda__Ocarina_of_Time-285x380_3qDKVQU.jpg"
+                },
+                "ended_at": "2026-12-05T22:42:19.587Z",
+                "cancelled_at": null,
+                "recordable": true,
+                "recorded": true,
+                "user_finish_time": "P0DT01H06M25.727200S",
+                "full_race_url": "https://racetime.gg/oot/odd-sapphire-1866",
+                "bingo_version": "10.6"
+            },
+            {
                 "name": "oot/fearless-forest-9849",
                 "status": {
                     "value": "finished",
@@ -13878,7 +13915,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 06:48:48"
+        "last_updated": "2026-12-07 07:18:41"
     },
     "juwk": {
         "username": "juwk",
@@ -21210,7 +21247,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 06:50:28"
+        "last_updated": "2026-12-07 07:20:02"
     },
     "triforce3250": {
         "username": "triforce3250",
@@ -40863,7 +40900,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 06:53:24"
+        "last_updated": "2026-12-07 07:22:22"
     },
     "amateseru": {
         "username": "Amateseru",
@@ -43274,7 +43311,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 06:53:50"
+        "last_updated": "2026-12-07 07:22:43"
     },
     "tkc": {
         "username": "TKC",
@@ -57562,7 +57599,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 06:56:05"
+        "last_updated": "2026-12-07 07:24:29"
     },
     "fantatanked": {
         "username": "FantaTanked",
@@ -68779,7 +68816,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 06:58:14"
+        "last_updated": "2026-12-07 07:26:10"
     },
     "2dollargargoyle": {
         "username": "2DollarGargoyle",
@@ -80662,7 +80699,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:00:07"
+        "last_updated": "2026-12-07 07:27:38"
     },
     "runnerguy2489": {
         "username": "Runnerguy2489",
@@ -84960,7 +84997,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:00:51"
+        "last_updated": "2026-12-07 07:28:13"
     },
     "eggmeister": {
         "username": "Eggmeister",
@@ -107980,7 +108017,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 07:04:55"
+        "last_updated": "2026-12-07 07:31:18"
     },
     "hayafo": {
         "username": "hayafo",
@@ -110798,7 +110835,7 @@
                 "bingo_version": "10.3.2"
             }
         ],
-        "last_updated": "2026-12-06 07:05:23"
+        "last_updated": "2026-12-07 07:31:40"
     },
     "neefe": {
         "username": "neefe",
@@ -119869,7 +119906,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:06:50"
+        "last_updated": "2026-12-07 07:32:48"
     },
     "bonooru": {
         "username": "Bonooru",
@@ -120504,7 +120541,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:07:00"
+        "last_updated": "2026-12-07 07:32:56"
     },
     "timato": {
         "username": "Timato",
@@ -127096,7 +127133,7 @@
                 "bingo_version": "9.5.1"
             }
         ],
-        "last_updated": "2026-12-06 07:08:06"
+        "last_updated": "2026-12-07 07:33:47"
     },
     "mutantaura": {
         "username": "MutantAura",
@@ -139238,7 +139275,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:10:12"
+        "last_updated": "2026-12-07 07:35:25"
     },
     "jenslang": {
         "username": "jenslang",
@@ -149937,7 +149974,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:11:58"
+        "last_updated": "2026-12-07 07:36:48"
     },
     "link11": {
         "username": "Link11",
@@ -177582,7 +177619,7 @@
                 "bingo_version": "9.5.1"
             }
         ],
-        "last_updated": "2026-12-06 07:16:19"
+        "last_updated": "2026-12-07 07:40:12"
     },
     "mooseoot": {
         "username": "MooseOoT",
@@ -183582,7 +183619,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:17:32"
+        "last_updated": "2026-12-07 07:41:10"
     },
     "challensois_": {
         "username": "Challensois_",
@@ -197500,7 +197537,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:20:28"
+        "last_updated": "2026-12-07 07:43:30"
     },
     "averagegreg": {
         "username": "AverageGreg",
@@ -204425,7 +204462,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:21:35"
+        "last_updated": "2026-12-07 07:44:24"
     },
     "the__consultant": {
         "username": "the__consultant",
@@ -219860,7 +219897,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:24:30"
+        "last_updated": "2026-12-07 07:46:44"
     },
     "jake wright": {
         "username": "Jake Wright",
@@ -223307,7 +223344,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:25:10"
+        "last_updated": "2026-12-07 07:47:16"
     },
     "phoenixfeather": {
         "username": "PhoenixFeather",
@@ -223609,7 +223646,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 07:25:17"
+        "last_updated": "2026-12-07 07:47:22"
     },
     "adam": {
         "username": "Adam",
@@ -226686,7 +226723,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 07:25:48"
+        "last_updated": "2026-12-07 07:47:45"
     },
     "p.titou": {
         "username": "P.Titou",
@@ -246154,7 +246191,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:29:17"
+        "last_updated": "2026-12-07 07:50:32"
     },
     "chris7": {
         "username": "Chris7",
@@ -247862,7 +247899,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:29:37"
+        "last_updated": "2026-12-07 07:50:48"
     },
     "literallylake": {
         "username": "LiterallyLake",
@@ -258043,7 +258080,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:31:23"
+        "last_updated": "2026-12-07 07:52:11"
     },
     "realtimeattack64": {
         "username": "realtimeattack64",
@@ -258493,7 +258530,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:31:29"
+        "last_updated": "2026-12-07 07:52:16"
     },
     "sva": {
         "username": "sva",
@@ -259831,7 +259868,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:31:44"
+        "last_updated": "2026-12-07 07:52:28"
     },
     "tsundererar": {
         "username": "tsundererar",
@@ -261354,7 +261391,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:32:02"
+        "last_updated": "2026-12-07 07:52:42"
     },
     "arthuroudini": {
         "username": "ArthurOudini",
@@ -262507,7 +262544,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 07:32:25"
+        "last_updated": "2026-12-07 07:53:00"
     },
     "coffeepot": {
         "username": "CoffeePot",
@@ -289486,7 +289523,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:36:36"
+        "last_updated": "2026-12-07 07:56:14"
     },
     "diamondflash27": {
         "username": "DiamondFlash27",
@@ -290602,7 +290639,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:36:53"
+        "last_updated": "2026-12-07 07:56:27"
     },
     "paintskate8": {
         "username": "PaintSkate8",
@@ -294752,7 +294789,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:37:34"
+        "last_updated": "2026-12-07 07:56:59"
     },
     "grego": {
         "username": "Grego",
@@ -300641,7 +300678,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:38:48"
+        "last_updated": "2026-12-07 07:57:57"
     },
     "mikekatz45": {
         "username": "MikeKatz45",
@@ -301831,7 +301868,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:39:05"
+        "last_updated": "2026-12-07 07:58:10"
     },
     "blinkzy": {
         "username": "blinkzy",
@@ -304538,7 +304575,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:39:32"
+        "last_updated": "2026-12-07 07:58:31"
     },
     "darker": {
         "username": "Darker",
@@ -312129,7 +312166,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:40:59"
+        "last_updated": "2026-12-07 07:59:39"
     },
     "dotzo": {
         "username": "dotzo",
@@ -313282,7 +313319,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:41:20"
+        "last_updated": "2026-12-07 07:59:55"
     },
     "xwillmarktheplace": {
         "username": "xwillmarktheplace",
@@ -315212,7 +315249,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:41:41"
+        "last_updated": "2026-12-07 08:00:14"
     },
     "nalle": {
         "username": "Nalle",
@@ -322951,7 +322988,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:43:05"
+        "last_updated": "2026-12-07 08:01:20"
     },
     "lulz": {
         "username": "Lulz",
@@ -323512,7 +323549,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 07:43:12"
+        "last_updated": "2026-12-07 08:01:26"
     },
     "scaramanga": {
         "username": "scaramanga",
@@ -323851,11 +323888,85 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 07:43:18"
+        "last_updated": "2026-12-07 08:01:31"
     },
     "skepticole": {
         "username": "skepticole",
         "races": [
+            {
+                "name": "oot/odd-sapphire-1866",
+                "status": {
+                    "value": "finished",
+                    "verbose_value": "Finished",
+                    "help_text": "This race has been completed"
+                },
+                "url": "/oot/odd-sapphire-1866",
+                "data_url": "/oot/odd-sapphire-1866/data",
+                "goal": {
+                    "name": "Bingo",
+                    "custom": false
+                },
+                "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=717055&mode=normal",
+                "entrants_count": 3,
+                "entrants_count_finished": 3,
+                "entrants_count_inactive": 0,
+                "opened_at": "2026-12-05T21:01:02.495Z",
+                "started_at": "2026-12-05T21:11:26.275Z",
+                "time_limit": "P1DT00H00M00S",
+                "opened_by_bot": null,
+                "category": {
+                    "name": "The Legend of Zelda: Ocarina of Time",
+                    "short_name": "OoT",
+                    "slug": "oot",
+                    "url": "/oot",
+                    "data_url": "/oot/data",
+                    "image": "https://racetime.gg/media/The_Legend_of_Zelda__Ocarina_of_Time-285x380_3qDKVQU.jpg"
+                },
+                "ended_at": "2026-12-05T22:42:19.587Z",
+                "cancelled_at": null,
+                "recordable": true,
+                "recorded": true,
+                "user_finish_time": "P0DT01H20M25.661175S",
+                "full_race_url": "https://racetime.gg/oot/odd-sapphire-1866",
+                "bingo_version": "10.6"
+            },
+            {
+                "name": "oot/fortunate-farore-9988",
+                "status": {
+                    "value": "finished",
+                    "verbose_value": "Finished",
+                    "help_text": "This race has been completed"
+                },
+                "url": "/oot/fortunate-farore-9988",
+                "data_url": "/oot/fortunate-farore-9988/data",
+                "goal": {
+                    "name": "Bingo",
+                    "custom": false
+                },
+                "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=386395&mode=normal",
+                "entrants_count": 2,
+                "entrants_count_finished": 2,
+                "entrants_count_inactive": 0,
+                "opened_at": "2026-12-05T17:56:50.628Z",
+                "started_at": "2026-12-05T18:06:02.621Z",
+                "time_limit": "P1DT00H00M00S",
+                "opened_by_bot": null,
+                "category": {
+                    "name": "The Legend of Zelda: Ocarina of Time",
+                    "short_name": "OoT",
+                    "slug": "oot",
+                    "url": "/oot",
+                    "data_url": "/oot/data",
+                    "image": "https://racetime.gg/media/The_Legend_of_Zelda__Ocarina_of_Time-285x380_3qDKVQU.jpg"
+                },
+                "ended_at": "2026-12-05T19:47:03.820Z",
+                "cancelled_at": null,
+                "recordable": true,
+                "recorded": true,
+                "user_finish_time": "P0DT01H10M21.121849S",
+                "full_race_url": "https://racetime.gg/oot/fortunate-farore-9988",
+                "bingo_version": "10.6"
+            },
             {
                 "name": "oot/graceful-likelike-6166",
                 "status": {
@@ -334143,7 +334254,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 07:45:01"
+        "last_updated": "2026-12-07 08:02:55"
     },
     "reaper": {
         "username": "Reaper",
@@ -342141,7 +342252,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 07:46:42"
+        "last_updated": "2026-12-07 08:04:16"
     },
     "wickedgligar": {
         "username": "WickedGligar",
@@ -348881,7 +348992,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:47:56"
+        "last_updated": "2026-12-07 08:05:17"
     },
     "magnumpi47": {
         "username": "magnumpi47",
@@ -348961,7 +349072,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 07:47:59"
+        "last_updated": "2026-12-07 08:05:20"
     },
     "gombill": {
         "username": "Gombill",
@@ -350669,7 +350780,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 07:48:16"
+        "last_updated": "2026-12-07 08:05:34"
     },
     "woli": {
         "username": "Woli",
@@ -354116,7 +354227,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:49:04"
+        "last_updated": "2026-12-07 08:06:13"
     },
     "makko": {
         "username": "makko",
@@ -356379,7 +356490,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 07:49:26"
+        "last_updated": "2026-12-07 08:06:31"
     },
     "goodgortho": {
         "username": "goodgortho",
@@ -360973,7 +361084,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 07:50:18"
+        "last_updated": "2026-12-07 08:07:13"
     },
     "zella": {
         "username": "Zella",
@@ -365826,7 +365937,7 @@
                 "bingo_version": "10.5.1"
             }
         ],
-        "last_updated": "2026-12-06 07:51:17"
+        "last_updated": "2026-12-07 08:08:00"
     },
     "armorysons": {
         "username": "ArmorySons",
@@ -366350,7 +366461,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 07:51:24"
+        "last_updated": "2026-12-07 08:08:06"
     },
     "xxx_d4rk_g4m3r_79_xxx": {
         "username": "XxX_D4rk_G4m3r_79_XxX",
@@ -371425,7 +371536,7 @@
                 "bingo_version": "10.3"
             }
         ],
-        "last_updated": "2026-12-06 07:52:22"
+        "last_updated": "2026-12-07 08:08:54"
     },
     "cloudike": {
         "username": "Cloudike",
@@ -374021,7 +374132,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:52:54"
+        "last_updated": "2026-12-07 08:09:20"
     },
     "adef": {
         "username": "adef",
@@ -376728,7 +376839,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:53:22"
+        "last_updated": "2026-12-07 08:09:43"
     },
     "xanra": {
         "username": "Xanra",
@@ -380804,7 +380915,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:54:02"
+        "last_updated": "2026-12-07 08:10:15"
     },
     "fenyan": {
         "username": "Fenyan",
@@ -385694,7 +385805,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:54:50"
+        "last_updated": "2026-12-07 08:10:53"
     },
     "numberplay": {
         "username": "Numberplay",
@@ -387994,7 +388105,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:55:17"
+        "last_updated": "2026-12-07 08:11:15"
     },
     "cma": {
         "username": "Cma",
@@ -388370,7 +388481,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 07:55:23"
+        "last_updated": "2026-12-07 08:11:20"
     },
     "cabbage72": {
         "username": "Cabbage72",
@@ -393963,7 +394074,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:56:26"
+        "last_updated": "2026-12-07 08:12:10"
     },
     "psymarth": {
         "username": "PsyMarth",
@@ -396300,7 +396411,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 07:56:54"
+        "last_updated": "2026-12-07 08:12:32"
     },
     "quickkiran": {
         "username": "QuickKiran",
@@ -399340,7 +399451,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:57:27"
+        "last_updated": "2026-12-07 08:12:59"
     },
     "hapenfors": {
         "username": "Hapenfors",
@@ -400456,7 +400567,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 07:57:41"
+        "last_updated": "2026-12-07 08:13:10"
     },
     "worn_mittens": {
         "username": "Worn_Mittens",
@@ -405346,7 +405457,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 07:58:31"
+        "last_updated": "2026-12-07 08:13:49"
     },
     "valientlink": {
         "username": "Valientlink",
@@ -405537,11 +405648,85 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 07:58:36"
+        "last_updated": "2026-12-07 08:13:53"
     },
     "kurt": {
         "username": "Kurt",
         "races": [
+            {
+                "name": "oot/odd-sapphire-1866",
+                "status": {
+                    "value": "finished",
+                    "verbose_value": "Finished",
+                    "help_text": "This race has been completed"
+                },
+                "url": "/oot/odd-sapphire-1866",
+                "data_url": "/oot/odd-sapphire-1866/data",
+                "goal": {
+                    "name": "Bingo",
+                    "custom": false
+                },
+                "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=717055&mode=normal",
+                "entrants_count": 3,
+                "entrants_count_finished": 3,
+                "entrants_count_inactive": 0,
+                "opened_at": "2026-12-05T21:01:02.495Z",
+                "started_at": "2026-12-05T21:11:26.275Z",
+                "time_limit": "P1DT00H00M00S",
+                "opened_by_bot": null,
+                "category": {
+                    "name": "The Legend of Zelda: Ocarina of Time",
+                    "short_name": "OoT",
+                    "slug": "oot",
+                    "url": "/oot",
+                    "data_url": "/oot/data",
+                    "image": "https://racetime.gg/media/The_Legend_of_Zelda__Ocarina_of_Time-285x380_3qDKVQU.jpg"
+                },
+                "ended_at": "2026-12-05T22:42:19.587Z",
+                "cancelled_at": null,
+                "recordable": true,
+                "recorded": true,
+                "user_finish_time": "P0DT01H30M53.282598S",
+                "full_race_url": "https://racetime.gg/oot/odd-sapphire-1866",
+                "bingo_version": "10.6"
+            },
+            {
+                "name": "oot/fortunate-farore-9988",
+                "status": {
+                    "value": "finished",
+                    "verbose_value": "Finished",
+                    "help_text": "This race has been completed"
+                },
+                "url": "/oot/fortunate-farore-9988",
+                "data_url": "/oot/fortunate-farore-9988/data",
+                "goal": {
+                    "name": "Bingo",
+                    "custom": false
+                },
+                "info": "https://ootbingo.github.io/bingo/bingo.html?version=10.6&seed=386395&mode=normal",
+                "entrants_count": 2,
+                "entrants_count_finished": 2,
+                "entrants_count_inactive": 0,
+                "opened_at": "2026-12-05T17:56:50.628Z",
+                "started_at": "2026-12-05T18:06:02.621Z",
+                "time_limit": "P1DT00H00M00S",
+                "opened_by_bot": null,
+                "category": {
+                    "name": "The Legend of Zelda: Ocarina of Time",
+                    "short_name": "OoT",
+                    "slug": "oot",
+                    "url": "/oot",
+                    "data_url": "/oot/data",
+                    "image": "https://racetime.gg/media/The_Legend_of_Zelda__Ocarina_of_Time-285x380_3qDKVQU.jpg"
+                },
+                "ended_at": "2026-12-05T19:47:03.820Z",
+                "cancelled_at": null,
+                "recordable": true,
+                "recorded": true,
+                "user_finish_time": "P0DT01H41M01.068987S",
+                "full_race_url": "https://racetime.gg/oot/fortunate-farore-9988",
+                "bingo_version": "10.6"
+            },
             {
                 "name": "oot/chaotic-rupee-2492",
                 "status": {
@@ -408096,7 +408281,7 @@
                 "bingo_version": "10.5.1"
             }
         ],
-        "last_updated": "2026-12-06 07:59:03"
+        "last_updated": "2026-12-07 08:14:16"
     },
     "ilher": {
         "username": "Ilher",
@@ -408287,7 +408472,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:59:08"
+        "last_updated": "2026-12-07 08:14:20"
     },
     "apasher": {
         "username": "Apasher",
@@ -408774,7 +408959,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:59:15"
+        "last_updated": "2026-12-07 08:14:26"
     },
     "gsk8": {
         "username": "gsk8",
@@ -409113,7 +409298,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 07:59:26"
+        "last_updated": "2026-12-07 08:14:35"
     },
     "k4erup": {
         "username": "k4erup",
@@ -410673,7 +410858,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 07:59:42"
+        "last_updated": "2026-12-07 08:14:48"
     },
     "jfm2796": {
         "username": "JFM2796",
@@ -417191,7 +417376,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:00:56"
+        "last_updated": "2026-12-07 08:15:46"
     },
     "sloth": {
         "username": "Sloth",
@@ -417493,7 +417678,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:01:03"
+        "last_updated": "2026-12-07 08:15:52"
     },
     "matttinthehat": {
         "username": "MatttInTheHat",
@@ -421569,7 +421754,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:01:49"
+        "last_updated": "2026-12-07 08:16:27"
     },
     "ladylambdadeltasdandruff": {
         "username": "LadyLambdadeltasDandruff",
@@ -422389,7 +422574,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:01:59"
+        "last_updated": "2026-12-07 08:16:36"
     },
     "sariasobject": {
         "username": "SariasObject",
@@ -423542,7 +423727,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:02:45"
+        "last_updated": "2026-12-07 08:17:13"
     },
     "fleush": {
         "username": "Fleush",
@@ -426545,7 +426730,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:03:16"
+        "last_updated": "2026-12-07 08:17:37"
     },
     "prettybigjoe": {
         "username": "prettybigjoe",
@@ -426699,7 +426884,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:03:20"
+        "last_updated": "2026-12-07 08:17:41"
     },
     "myelin": {
         "username": "Myelin",
@@ -430442,7 +430627,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:04:03"
+        "last_updated": "2026-12-07 08:18:15"
     },
     "davpat": {
         "username": "Davpat",
@@ -430633,7 +430818,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:04:07"
+        "last_updated": "2026-12-07 08:18:19"
     },
     "tompouce": {
         "username": "TomPouce",
@@ -431786,7 +431971,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:04:27"
+        "last_updated": "2026-12-07 08:18:35"
     },
     "shirosoluna": {
         "username": "shirosoluna",
@@ -433383,7 +433568,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:04:56"
+        "last_updated": "2026-12-07 08:18:58"
     },
     "tashman91": {
         "username": "Tashman91",
@@ -434351,7 +434536,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:05:08"
+        "last_updated": "2026-12-07 08:19:07"
     },
     "matz": {
         "username": "Matz",
@@ -436059,7 +436244,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:05:32"
+        "last_updated": "2026-12-07 08:19:26"
     },
     "plasma-parse": {
         "username": "plasma-parse",
@@ -437434,7 +437619,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 08:05:47"
+        "last_updated": "2026-12-07 08:19:38"
     },
     "countdown": {
         "username": "Countdown",
@@ -442361,7 +442546,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:06:51"
+        "last_updated": "2026-12-07 08:20:29"
     },
     "midboss": {
         "username": "Midboss",
@@ -442404,7 +442589,7 @@
                 "bingo_version": "10.6"
             }
         ],
-        "last_updated": "2026-12-06 08:06:54"
+        "last_updated": "2026-12-07 08:20:31"
     },
     "bou_frost": {
         "username": "Bou_Frost",
@@ -442965,7 +443150,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 08:07:02"
+        "last_updated": "2026-12-07 08:20:37"
     },
     "yanis": {
         "username": "Yanis",
@@ -443193,7 +443378,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:07:06"
+        "last_updated": "2026-12-07 08:20:41"
     },
     "photon": {
         "username": "Photon",
@@ -444013,7 +444198,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:07:16"
+        "last_updated": "2026-12-07 08:20:49"
     },
     "noface099": {
         "username": "noface099",
@@ -448311,7 +448496,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:08:18"
+        "last_updated": "2026-12-07 08:21:39"
     },
     "sonfloro": {
         "username": "Sonfloro",
@@ -448872,7 +449057,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 08:08:25"
+        "last_updated": "2026-12-07 08:21:45"
     },
     "condor": {
         "username": "Condor",
@@ -449359,7 +449544,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:08:32"
+        "last_updated": "2026-12-07 08:21:51"
     },
     "zeru": {
         "username": "Zeru",
@@ -451733,7 +451918,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:09:00"
+        "last_updated": "2026-12-07 08:22:14"
     },
     "moosecrap": {
         "username": "moosecrap",
@@ -460064,7 +460249,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:10:17"
+        "last_updated": "2026-12-07 08:23:16"
     },
     "benstephens56": {
         "username": "benstephens56",
@@ -460884,7 +461069,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:10:27"
+        "last_updated": "2026-12-07 08:23:23"
     },
     "zar": {
         "username": "ZAR",
@@ -461075,7 +461260,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 08:10:30"
+        "last_updated": "2026-12-07 08:23:27"
     },
     "honkymcbutterball": {
         "username": "HonkyMcButterball",
@@ -461303,7 +461488,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:10:37"
+        "last_updated": "2026-12-07 08:23:32"
     },
     "caidren": {
         "username": "Caidren",
@@ -463196,7 +463381,7 @@
                 "bingo_version": "10.3.2"
             }
         ],
-        "last_updated": "2026-12-06 08:11:05"
+        "last_updated": "2026-12-07 08:23:55"
     },
     "keys336": {
         "username": "keys336",
@@ -463498,7 +463683,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:11:21"
+        "last_updated": "2026-12-07 08:24:08"
     },
     "gc1": {
         "username": "gc1",
@@ -463652,7 +463837,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:11:24"
+        "last_updated": "2026-12-07 08:24:11"
     },
     "brocolli4": {
         "username": "brocolli4",
@@ -464842,7 +465027,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:11:37"
+        "last_updated": "2026-12-07 08:24:22"
     },
     "shaggy": {
         "username": "shaggy",
@@ -469436,7 +469621,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:12:21"
+        "last_updated": "2026-12-07 08:24:57"
     },
     "cynsitive": {
         "username": "cynsitive",
@@ -469479,7 +469664,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:12:24"
+        "last_updated": "2026-12-07 08:25:00"
     },
     "west0pher": {
         "username": "West0pher",
@@ -470003,7 +470188,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:12:35"
+        "last_updated": "2026-12-07 08:25:09"
     },
     "mathias8750": {
         "username": "mathias8750",
@@ -471822,7 +472007,7 @@
                 "bingo_version": "10.5.1"
             }
         ],
-        "last_updated": "2026-12-06 08:12:59"
+        "last_updated": "2026-12-07 08:25:29"
     },
     "taaboo": {
         "username": "taaboo",
@@ -471976,7 +472161,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:13:02"
+        "last_updated": "2026-12-07 08:25:32"
     },
     "skyreon": {
         "username": "Skyreon",
@@ -472796,7 +472981,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:13:13"
+        "last_updated": "2026-12-07 08:25:41"
     },
     "lexwatercolor": {
         "username": "LexWatercolor",
@@ -472950,7 +473135,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:13:16"
+        "last_updated": "2026-12-07 08:25:44"
     },
     "niamek": {
         "username": "Niamek",
@@ -473252,7 +473437,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 08:13:24"
+        "last_updated": "2026-12-07 08:25:50"
     },
     "tsuyoi": {
         "username": "tsuyoi",
@@ -473739,7 +473924,7 @@
                 "bingo_version": "10.5.1"
             }
         ],
-        "last_updated": "2026-12-06 08:13:37"
+        "last_updated": "2026-12-07 08:26:00"
     },
     "kayro64": {
         "username": "Kayro64",
@@ -474300,7 +474485,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:13:48"
+        "last_updated": "2026-12-07 08:26:10"
     },
     "rjminotaur": {
         "username": "Rjminotaur",
@@ -474380,7 +474565,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:13:51"
+        "last_updated": "2026-12-07 08:26:13"
     },
     "gamestabled": {
         "username": "gamestabled",
@@ -474867,7 +475052,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:13:58"
+        "last_updated": "2026-12-07 08:26:18"
     },
     "zer0sg_1": {
         "username": "Zer0SG_1",
@@ -476464,7 +476649,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:14:16"
+        "last_updated": "2026-12-07 08:26:33"
     },
     "cisco64": {
         "username": "Cisco64",
@@ -476655,7 +476840,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:14:20"
+        "last_updated": "2026-12-07 08:26:36"
     },
     "slask": {
         "username": "Slask",
@@ -476809,7 +476994,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:14:23"
+        "last_updated": "2026-12-07 08:26:39"
     },
     "rubixmagic": {
         "username": "Rubixmagic",
@@ -477333,7 +477518,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:14:31"
+        "last_updated": "2026-12-07 08:26:46"
     },
     "peatsheep": {
         "username": "peatsheep",
@@ -477857,7 +478042,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:14:39"
+        "last_updated": "2026-12-07 08:26:52"
     },
     "nonsensebread": {
         "username": "Nonsensebread",
@@ -477900,7 +478085,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:14:42"
+        "last_updated": "2026-12-07 08:26:55"
     },
     "ohrange": {
         "username": "Ohrange",
@@ -477980,7 +478165,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:14:45"
+        "last_updated": "2026-12-07 08:26:58"
     },
     "zachlink99": {
         "username": "ZachLink99",
@@ -478171,7 +478356,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 08:14:50"
+        "last_updated": "2026-12-07 08:27:02"
     },
     "maddie": {
         "username": "Maddie",
@@ -478436,7 +478621,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:14:55"
+        "last_updated": "2026-12-07 08:27:07"
     },
     "alaris": {
         "username": "Alaris",
@@ -478553,7 +478738,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:15:04"
+        "last_updated": "2026-12-07 08:27:14"
     },
     "mkbgnr": {
         "username": "mkbgnr",
@@ -479299,7 +479484,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:15:17"
+        "last_updated": "2026-12-07 08:27:25"
     },
     "nkitten": {
         "username": "Nkitten",
@@ -479416,7 +479601,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 08:15:20"
+        "last_updated": "2026-12-07 08:27:28"
     },
     "linky628": {
         "username": "linky628",
@@ -479533,7 +479718,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 08:15:24"
+        "last_updated": "2026-12-07 08:27:31"
     },
     "swagieswamp": {
         "username": "swagieswamp",
@@ -479613,7 +479798,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:15:30"
+        "last_updated": "2026-12-07 08:27:36"
     },
     "fadoxthon": {
         "username": "Fadoxthon",
@@ -480211,7 +480396,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:15:38"
+        "last_updated": "2026-12-07 08:27:43"
     },
     "mikekanis": {
         "username": "MikeKanis",
@@ -480254,7 +480439,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:15:41"
+        "last_updated": "2026-12-07 08:27:45"
     },
     "sorokya": {
         "username": "Sorokya",
@@ -480297,7 +480482,7 @@
                 "bingo_version": "10.5.1"
             }
         ],
-        "last_updated": "2026-12-06 08:15:44"
+        "last_updated": "2026-12-07 08:27:48"
     },
     "monochromii": {
         "username": "monochromii",
@@ -480710,7 +480895,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:15:54"
+        "last_updated": "2026-12-07 08:27:56"
     },
     "katienoelle": {
         "username": "katienoelle",
@@ -480938,7 +481123,7 @@
                 "bingo_version": "10.3.1"
             }
         ],
-        "last_updated": "2026-12-06 08:15:58"
+        "last_updated": "2026-12-07 08:28:00"
     },
     "sestral": {
         "username": "Sestral",
@@ -481758,7 +481943,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:16:11"
+        "last_updated": "2026-12-07 08:28:11"
     },
     "zombie_god": {
         "username": "Zombie_God",
@@ -481801,7 +481986,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:16:14"
+        "last_updated": "2026-12-07 08:28:13"
     },
     "zefloppies": {
         "username": "ZeFloppies",
@@ -482066,7 +482251,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:16:19"
+        "last_updated": "2026-12-07 08:28:18"
     },
     "soda": {
         "username": "soda",
@@ -482405,7 +482590,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:16:28"
+        "last_updated": "2026-12-07 08:28:24"
     },
     "speedbayer_": {
         "username": "Speedbayer_",
@@ -482448,7 +482633,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:16:31"
+        "last_updated": "2026-12-07 08:28:27"
     },
     "spitle": {
         "username": "Spitle",
@@ -482491,7 +482676,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:16:34"
+        "last_updated": "2026-12-07 08:28:30"
     },
     "thags15": {
         "username": "thags15",
@@ -482534,7 +482719,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:16:42"
+        "last_updated": "2026-12-07 08:28:37"
     },
     "purple tissue box": {
         "username": "purple tissue box",
@@ -482577,7 +482762,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:16:47"
+        "last_updated": "2026-12-07 08:28:41"
     },
     "kayla": {
         "username": "Kayla",
@@ -483064,7 +483249,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:16:55"
+        "last_updated": "2026-12-07 08:28:48"
     },
     "haktical": {
         "username": "haktical",
@@ -483366,7 +483551,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:17:01"
+        "last_updated": "2026-12-07 08:28:53"
     },
     "clydepowers": {
         "username": "ClydePowers",
@@ -484334,7 +484519,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:17:18"
+        "last_updated": "2026-12-07 08:29:06"
     },
     "nozzly": {
         "username": "nozzly",
@@ -484451,7 +484636,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:17:33"
+        "last_updated": "2026-12-07 08:29:18"
     },
     "pancaketurtle": {
         "username": "PancakeTurtle",
@@ -484531,7 +484716,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:17:36"
+        "last_updated": "2026-12-07 08:29:20"
     },
     "aksannyi": {
         "username": "Aksannyi",
@@ -484574,7 +484759,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:17:45"
+        "last_updated": "2026-12-07 08:29:28"
     },
     "the corpser": {
         "username": "The corpser",
@@ -485172,7 +485357,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:17:54"
+        "last_updated": "2026-12-07 08:29:36"
     },
     "chefbear": {
         "username": "ChefBear",
@@ -488545,7 +488730,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:18:34"
+        "last_updated": "2026-12-07 08:30:06"
     },
     "crafth": {
         "username": "Crafth",
@@ -488588,7 +488773,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:18:36"
+        "last_updated": "2026-12-07 08:30:08"
     },
     "khuno": {
         "username": "khuno",
@@ -488816,7 +489001,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:18:41"
+        "last_updated": "2026-12-07 08:30:12"
     },
     "figure8": {
         "username": "Figure8",
@@ -489044,7 +489229,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:18:47"
+        "last_updated": "2026-12-07 08:30:18"
     },
     "glasfolie": {
         "username": "Glasfolie",
@@ -489235,7 +489420,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:18:51"
+        "last_updated": "2026-12-07 08:30:21"
     },
     "cobeck": {
         "username": "Cobeck",
@@ -489463,7 +489648,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:18:56"
+        "last_updated": "2026-12-07 08:30:25"
     },
     "juchemao17": {
         "username": "Juchemao17",
@@ -489913,7 +490098,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:19:07"
+        "last_updated": "2026-12-07 08:30:34"
     },
     "thecowness": {
         "username": "TheCowness",
@@ -490363,7 +490548,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:19:16"
+        "last_updated": "2026-12-07 08:30:41"
     },
     "kouyou": {
         "username": "kouyou",
@@ -490517,7 +490702,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:19:19"
+        "last_updated": "2026-12-07 08:30:44"
     },
     "luichito": {
         "username": "Luichito",
@@ -490671,7 +490856,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:19:25"
+        "last_updated": "2026-12-07 08:30:49"
     },
     "savestate": {
         "username": "Savestate",
@@ -491121,7 +491306,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:19:32"
+        "last_updated": "2026-12-07 08:30:54"
     },
     "gc_one": {
         "username": "gc_one",
@@ -491830,7 +492015,7 @@
                 "bingo_version": "10.0"
             }
         ],
-        "last_updated": "2026-12-06 08:19:47"
+        "last_updated": "2026-12-07 08:31:06"
     },
     "khufufoofoo": {
         "username": "khufufoofoo",
@@ -492132,7 +492317,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:19:53"
+        "last_updated": "2026-12-07 08:31:11"
     },
     "tempest": {
         "username": "Tempest",
@@ -492175,7 +492360,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:19:56"
+        "last_updated": "2026-12-07 08:31:14"
     },
     "eltiokamina": {
         "username": "eltiokamina",
@@ -492218,7 +492403,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:20:02"
+        "last_updated": "2026-12-07 08:31:19"
     },
     "amber24": {
         "username": "Amber24",
@@ -492557,7 +492742,7 @@
                 "bingo_version": "10.3.1"
             }
         ],
-        "last_updated": "2026-12-06 08:20:09"
+        "last_updated": "2026-12-07 08:31:25"
     },
     "zemoo": {
         "username": "Zemoo",
@@ -492637,7 +492822,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:20:20"
+        "last_updated": "2026-12-07 08:31:34"
     },
     "nicv": {
         "username": "NicV",
@@ -492680,7 +492865,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:20:23"
+        "last_updated": "2026-12-07 08:31:36"
     },
     "jasoncario131": {
         "username": "jasoncario131",
@@ -493241,7 +493426,7 @@
                 "bingo_version": "10.5"
             }
         ],
-        "last_updated": "2026-12-06 08:20:49"
+        "last_updated": "2026-12-07 08:31:57"
     },
     "greenbomber": {
         "username": "GreenBomber",
@@ -493284,7 +493469,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:20:51"
+        "last_updated": "2026-12-07 08:31:59"
     },
     "santaslittlenibbler": {
         "username": "SantasLittleNibbler",
@@ -493401,7 +493586,7 @@
                 "bingo_version": "Unknown"
             }
         ],
-        "last_updated": "2026-12-06 08:20:55"
+        "last_updated": "2026-12-07 08:32:02"
     },
     "colin": {
         "username": "colin",
@@ -493444,7 +493629,7 @@
                 "bingo_version": "10.1"
             }
         ],
-        "last_updated": "2026-12-06 08:20:58"
+        "last_updated": "2026-12-07 08:32:05"
     },
     "lunaticj": {
         "username": "LunaticJ",
@@ -493487,7 +493672,7 @@
                 "bingo_version": "10.2"
             }
         ],
-        "last_updated": "2026-12-06 08:21:01"
+        "last_updated": "2026-12-07 08:32:08"
     },
     "ioliver": {
         "username": "iOliver",
@@ -493530,7 +493715,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:21:08"
+        "last_updated": "2026-12-07 08:32:14"
     },
     "willow the whimsical": {
         "username": "Willow The Whimsical",
@@ -493573,7 +493758,7 @@
                 "bingo_version": "10.4"
             }
         ],
-        "last_updated": "2026-12-06 08:21:11"
+        "last_updated": "2026-12-07 08:32:17"
     },
     "roseatia": {
         "username": "Roseatia",
@@ -495688,7 +495873,7 @@
                 "bingo_version": "10.6"
             }
         ],
-        "last_updated": "2026-12-06 08:21:38"
+        "last_updated": "2026-12-07 08:32:37"
     },
     "elijoot": {
         "username": "elijoot",
@@ -495768,7 +495953,7 @@
                 "bingo_version": "10.6"
             }
         ],
-        "last_updated": "2026-12-06 08:21:42"
+        "last_updated": "2026-12-07 08:32:41"
     },
     "ziranui": {
         "username": "ziranui",
@@ -496514,7 +496699,7 @@
                 "bingo_version": "10.5.1"
             }
         ],
-        "last_updated": "2026-12-06 08:21:51"
+        "last_updated": "2026-12-07 08:32:49"
     },
     "zfg": {
         "username": "ZFG",
@@ -496742,7 +496927,7 @@
                 "bingo_version": "10.6"
             }
         ],
-        "last_updated": "2026-12-06 08:21:55"
+        "last_updated": "2026-12-07 08:32:52"
     },
     "druncle_titus": {
         "username": "Druncle_Titus",
@@ -497007,7 +497192,7 @@
                 "bingo_version": "10.6"
             }
         ],
-        "last_updated": "2026-12-06 08:22:01"
+        "last_updated": "2026-12-07 08:32:56"
     },
     "lloyd": {
         "username": "lloyd",
@@ -499270,7 +499455,7 @@
                 "bingo_version": "10.6"
             }
         ],
-        "last_updated": "2026-12-06 08:22:27"
+        "last_updated": "2026-12-07 08:33:17"
     },
     "realzombiegod": {
         "username": "RealZombieGod",
@@ -499535,6 +499720,6 @@
                 "bingo_version": "10.6"
             }
         ],
-        "last_updated": "2026-12-06 08:22:32"
+        "last_updated": "2026-12-07 08:33:21"
     }
 }
